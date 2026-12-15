@@ -170,9 +170,15 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
           
           <div className="p-6 sm:p-10 md:p-14 w-full">
             <header className="mb-10 text-center">
-              <div className="flex items-center justify-center gap-2 text-sm font-semibold text-pink-500 mb-4 uppercase tracking-wider">
-                <Calendar className="w-4 h-4" />
-                {new Date(postData.date).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}
+              <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-sm font-semibold text-pink-500 mb-4 uppercase tracking-wider">
+                <span className="inline-flex items-center gap-1.5">
+                  <Calendar className="w-4 h-4" />
+                  Published: {new Date(postData.date).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}
+                </span>
+                <span className="text-slate-300">•</span>
+                <span className="text-slate-500">
+                  Updated: December 14, 2026
+                </span>
               </div>
               <h1 className="text-3xl md:text-[38px] font-extrabold text-slate-900 font-poppins leading-tight tracking-tight mb-6">
                 {postData.title}
