@@ -87,7 +87,7 @@ const socialIcons = [
   { Icon: Facebook, name: "Facebook", href: "https://facebook.com/signsnano" },
   { Icon: Instagram, name: "Instagram", href: "https://instagram.com/nanosigns" },
   { Icon: Linkedin, name: "LinkedIn", href: "https://www.linkedin.com/company/nano-signs" },
-  { Icon: Youtube, name: "YouTube", href: "https://www.youtube.com/@nanosigns" },
+  { Icon: Youtube, name: "YouTube", href: "https://www.youtube.com/@NanoSignsPrint" },
   { Icon: Twitter, name: "X", href: "https://x.com/nanosigns1" },
 ];
 
