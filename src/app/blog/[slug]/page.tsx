@@ -177,9 +177,9 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
               <h1 className="text-3xl md:text-[38px] font-extrabold text-slate-900 font-poppins leading-tight tracking-tight mb-6">
                 {postData.title}
               </h1>
-              {postData.description && (
+              {postData.description && postData.description.replace(/\s*from our archive\.?/i, "").trim() && (
                 <p className="text-lg md:text-xl text-slate-600 leading-relaxed max-w-3xl mx-auto">
-                  {postData.description}
+                  {postData.description.replace(/\s*from our archive\.?/i, "").trim()}
                 </p>
               )}
             </header>
