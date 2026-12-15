@@ -1,45 +1,51 @@
 ---
 title: "LED Channel Letters"
-date: "2021-05-16"
-description: "LED Channel Letters from our archive."
+date: "2022-03-04"
+description: "Custom 3D illuminated LED channel letters in Toronto. Front-lit, backlit halo, and combination architectural storefront signage."
 image: "/uploads/2021/05/steel-channel-letters.jpg"
 type: "product"
 ---
 
-## best Channel Letter Signs in Nano Signs For standard fonts and sizes, there is also the option of molded plastic letters. Channel letters are not just for the exterior of the building, they can be incorporated on the interior in a shopping mall or business lobby.Channel letters could be fabricated from 10" high minimum up to 120" high depending on the size of your letter there are different production processes, these letters are made using either 3", 4" and 6" depth aluminum coils, these coils could either be painted to the color of choice, stainless steel, brushed steel or chrome.
+## Quick Answer
 
-## Channel Letter Sign options
+> **LED channel letters** are custom 3D dimensional letters—typically fabricated from rust-resistant aluminum returns and acrylic faces—illuminated with energy-efficient LED modules. They are the standard choice for commercial storefronts, plazas, and office buildings in Toronto and across Canada.
 
-*   Frontlit channel letter sign
-*   Front & Back lit channel
-*   Backlit letter sign
-*   Frontlit channel letter sign
-*   Channel letter on raceway
-*   Chrome channel letter sign
+---
 
-## Channel Letter Signs:
+## Types of LED Channel Letter Illumination
 
-are great for storefront signage and provide more dimension than flat cut and cast metal letters. The letter can is painted and fitted with light-emitting diode (LED) modules, transformers, and whips. Channel letters are Custom LED sign-made [metal](https://en.wikipedia.org/wiki/Metal) or [plastic](https://en.wikipedia.org/wiki/Plastic) letters commonly used in exterior signage on public and commercial buildings, and often internally illuminated. Unlit three-dimensional letters that are applied to sign panels or monuments are usually referred to as dimensional letters.
+| Illumination Style | How It Looks | Best For |
+|---|---|---|
+| **Front-Lit (Standard)** | Bright glow through the coloured acrylic face | Maximum street & plaza visibility |
+| **Halo-Lit (Backlit)** | Soft, upscale glow projected onto the wall behind the letter | Restaurants, boutiques, corporate lobbies |
+| **Combination (Front + Back)** | Illuminated face plus rear halo glow | High-impact flagship storefronts |
 
-### A standard Channel Letter Signs:
+## Materials & Construction for Canadian Weather
 
-is a three-dimensional graphic sign element. Its channel is fabricated from sheet metal, most often [aluminum](https://en.wikipedia.org/wiki/Aluminum "Aluminum") since it will not rust. A flat sheet of aluminum is typically cut on a table by a computer-controlled router, laser.
+- **Aluminum Returns & Backs:** Lightweight, rust-resistant metal formed to your exact font and logo shape.
+- **Acrylic Faces:** UV-stable, impact-resistant faces that diffuse LED light evenly without hot spots.
+- **Sealed LED Modules:** Low-voltage, weather-sealed LEDs engineered to perform reliably through Ontario snow, rain, and freeze-thaw cycles.
 
-The letter can is painted and fitted with any lighting components necessary such as neon gas tubes or [light-emitting diode](https://en.wikipedia.org/wiki/Light-emitting_diode "Light-emitting diode") (LED) modules.
+## Mounting Methods
 
-### Custom LED sign
+1. **Flush / Direct Mount:** Each letter is mounted individually to the building fascia for a clean architectural look.
+2. **Raceway Mount:** Letters are pre-mounted to a slim metal box (painted to match the building) that houses wiring and reduces wall penetrations.
 
-A translucent plastic face usually of 3⁄16 in (5 mm) thick sheet [acrylic fiber](https://en.wikipedia.org/wiki/Acrylic_fiber "Acrylic fiber") or [polycarbonate](https://en.wikipedia.org/wiki/Polycarbonate "Polycarbonate") is cut to fit the open face of the letter can.
+Explore [Custom Signs](/custom-signs), read our [LED Channel Installation Guide](/blog/install-led-channel), or [Request a Quote](/get-a-quote).
 
-A [trim](https://en.wiktionary.org/wiki/trim "wikt:trim") cap border is applied to its edges which gives the letter face a finished appearance and creates a fastening surface to attach it to the letter can. When illuminated at night, channel letters draw the eye of passers-by.
+## Frequently Asked Questions
 
-## Plastic formed Channel Letters
+### What is the difference between front-lit and halo-lit channel letters?
+Front-lit letters shine light forward through an acrylic face for maximum readability, while halo-lit letters project light backward onto the wall for a subtle, upscale glow.
 
-Formed channel letters feature a molded plastic backer with a raised lip. A plastic molded cover snaps over the base. The cover, or face, can be flat, round, or "prismatic" (faceted face) and is made from translucent light-diffusing colored plastic.
+### Are LED channel letters weatherproof for Toronto winters?
+Yes. Aluminum construction and weather-sealed LED modules are built for year-round outdoor Canadian conditions.
 
-Light is emitted from both the face and the sides of the letter. Cut vinyl can also be applied to the face to create various colored light effects, or to produce a halo effect. The plastic face can also be made with a translucent chrome finish so the letters appear chrome by day, but still, light up at night.
+### What is a raceway mount?
+A raceway is a narrow metal channel that holds the letters and electrical wiring, reducing the number of holes drilled into your building facade.
 
-Nano Signs Toronto
+### Do channel letters require a sign permit in Toronto?
+Most permanent exterior illuminated storefront signs require a municipal sign permit and landlord approval.
 
-###### [LED Display screen](\ /[LED channel Letters](\/[LED Lightboxes](\/[full color](\/[outdoor LED display](\/[Indoor LED display/](\[LED poster](\[/](\Custom LED sign
-
+### How are channel letters powered?
+They use low-voltage LED modules connected to a UL/CSA-listed power supply, consuming far less electricity than older neon-lit channel letters.

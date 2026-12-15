@@ -1,11 +1,12 @@
 import { getPostData, getSortedPostsData } from "@/lib/blog";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowLeft, Calendar, ArrowRight } from "lucide-react";
+import { ArrowLeft, Calendar } from "lucide-react";
 import { redirect, RedirectType } from "next/navigation";
 import { PRODUCTS_REGISTRY } from "@/lib/productsRegistry";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
+import { BlogConversionWidgets } from "@/components/BlogConversionWidgets";
 
 export const revalidate = 0;
 export const dynamic = "force-dynamic";
@@ -87,20 +88,64 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
     return { product, score };
   });
 
-  // Sort by highest score first, take top 3
-  const relatedProducts = scoredProducts.sort((a, b) => b.score - a.score).slice(0, 3).map(p => p.product);
+  // Sort by highest score first, take top 4
+  const relatedProducts = scoredProducts
+    .sort((a, b) => b.score - a.score)
+    .slice(0, 4)
+    .map(({ product }) => {
+      const catId =
+        Object.keys(PRODUCTS_REGISTRY).find((key) =>
+          PRODUCTS_REGISTRY[key].products.some((p) => p.id === product.id)
+        ) || "custom-signs";
+      return {
+        id: product.id,
+        catId,
+        name: product.name,
+        description: product.description,
+        image: product.image,
+      };
+    });
 
   return (
     <>
       <Header />
-      <main className="min-h-screen bg-slate-50 pt-8 pb-20">
-      <div className="max-w-7xl mx-auto px-4 md:px-8">
-        <Link href="/blog" className="inline-flex items-center text-sm font-bold text-gray-500 hover:text-pink-500 transition-colors mb-8">
+      <main className="min-h-screen bg-slate-50 pt-8 pb-24 md:pb-20">
+      <div className="max-w-5xl mx-auto px-4 md:px-8">
+        <Link href="/blog" className="inline-flex items-center text-sm font-bold text-gray-500 hover:text-pink-500 transition-colors mb-6">
           <ArrowLeft className="w-4 h-4 mr-2" /> Back to Blog
         </Link>
         
-        <article className="bg-white rounded-3xl shadow-sm border border-pink-100 overflow-hidden">
-          {postData.image && (
+        <article className="bg-white rounded-3xl shadow-sm border border-slate-200/80 overflow-hidden">
+          {slug === "programmable-led-display-boards-vs-traditional-printed-banners" ? (
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4 bg-slate-950 p-4 md:p-6">
+              <div className="relative h-64 md:h-80 rounded-2xl overflow-hidden bg-slate-900 flex flex-col items-center justify-center">
+                <Image
+                  src="/images/products/main-page/programmable_led_sign-toronto-printing-ca.jpeg"
+                  alt="Programmable LED Display Board"
+                  fill
+                  priority
+                  unoptimized
+                  className="object-contain p-3"
+                />
+                <span className="relative z-10 mt-auto mb-2 px-3 py-1 rounded-full bg-slate-900/85 text-white text-xs font-semibold">
+                  Programmable LED Display Board
+                </span>
+              </div>
+              <div className="relative h-64 md:h-80 rounded-2xl overflow-hidden bg-slate-900 flex flex-col items-center justify-center">
+                <Image
+                  src="/images/products/main-page/retractable_roll_up_banner-toronto-printing-ca.png"
+                  alt="Traditional Printed Banner"
+                  fill
+                  priority
+                  unoptimized
+                  className="object-contain p-3"
+                />
+                <span className="relative z-10 mt-auto mb-2 px-3 py-1 rounded-full bg-slate-900/85 text-white text-xs font-semibold">
+                  Traditional Printed Banner
+                </span>
+              </div>
+            </div>
+          ) : postData.image ? (
             <div className="relative w-full h-72 md:h-[450px] bg-slate-950 overflow-hidden flex items-center justify-center">
               <Image
                 src={postData.image}
@@ -119,21 +164,21 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
                 className="object-contain relative z-10 p-4 max-h-full"
               />
             </div>
-          )}
+          ) : null}
 
 
           
-          <div className="p-6 md:p-12">
+          <div className="p-6 sm:p-10 md:p-14 w-full">
             <header className="mb-10 text-center">
               <div className="flex items-center justify-center gap-2 text-sm font-semibold text-pink-500 mb-4 uppercase tracking-wider">
                 <Calendar className="w-4 h-4" />
                 {new Date(postData.date).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}
               </div>
-              <h1 className="text-3xl md:text-5xl font-extrabold text-gray-900 font-poppins leading-tight tracking-tight mb-6">
+              <h1 className="text-3xl md:text-[38px] font-extrabold text-slate-900 font-poppins leading-tight tracking-tight mb-6">
                 {postData.title}
               </h1>
               {postData.description && (
-                <p className="text-lg md:text-xl text-gray-500 leading-relaxed max-w-2xl mx-auto">
+                <p className="text-lg md:text-xl text-slate-600 leading-relaxed max-w-3xl mx-auto">
                   {postData.description}
                 </p>
               )}
@@ -142,53 +187,11 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
             <div className="w-16 h-1 bg-gradient-to-r from-pink-500 to-[#b020ff] mx-auto rounded-full mb-10"></div>
 
             <div 
-              className="prose prose-lg md:prose-xl max-w-none prose-headings:font-poppins prose-headings:font-bold prose-h2:text-3xl prose-h2:text-gray-900 prose-p:text-gray-600 prose-a:text-pink-500 hover:prose-a:text-pink-600 prose-img:rounded-xl prose-img:shadow-sm prose-li:text-gray-600"
+              className="prose prose-lg w-full max-w-none prose-headings:font-poppins prose-headings:font-bold prose-h2:text-2xl md:prose-h2:text-[28px] prose-h2:text-slate-900 prose-h2:mt-12 prose-h2:mb-4 prose-h2:pb-2 prose-h2:border-b prose-h2:border-slate-200 prose-h3:text-xl md:prose-h3:text-[21px] prose-h3:text-slate-800 prose-h3:mt-8 prose-h3:mb-3 prose-p:text-base md:prose-p:text-[17px] prose-p:text-slate-700 prose-p:leading-[1.75] prose-p:mb-5 prose-a:text-pink-600 hover:prose-a:text-pink-700 prose-img:rounded-xl prose-img:shadow-sm prose-li:text-slate-700 prose-li:my-1.5 prose-table:block prose-table:overflow-x-auto md:prose-table:table prose-table:w-full prose-table:border-collapse prose-table:my-8 prose-th:bg-slate-900 prose-th:text-white prose-th:p-3 prose-th:text-left prose-td:p-3 prose-td:border-b prose-td:border-slate-200 prose-blockquote:border-l-4 prose-blockquote:border-pink-500 prose-blockquote:bg-pink-50/50 prose-blockquote:py-3 prose-blockquote:px-5 prose-blockquote:rounded-r-xl prose-blockquote:not-italic"
               dangerouslySetInnerHTML={{ __html: postData.contentHtml || "" }} 
             />
 
-            {/* Related Products Section */}
-            <div className="mt-20 pt-12 border-t border-gray-100">
-              <h3 className="text-2xl font-bold font-poppins text-gray-900 mb-8 text-center">
-                Need signage for your business?
-              </h3>
-              
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                {relatedProducts.map((product, i) => {
-                  // Find category for the link
-                  const catId = Object.keys(PRODUCTS_REGISTRY).find(key => 
-                    PRODUCTS_REGISTRY[key].products.some(p => p.id === product.id)
-                  ) || "custom-signs";
-
-                  return (
-                    <Link 
-                      key={i} 
-                      href={`/${catId}/${product.id}`}
-                      className="group block bg-gray-50 rounded-2xl overflow-hidden hover:shadow-md transition-all duration-300 border border-gray-100 hover:border-pink-200"
-                    >
-                      <div className="relative h-40 w-full overflow-hidden bg-white">
-                        <Image 
-                          src={product.image} 
-                          alt={product.name} 
-                          fill 
-                          className="object-cover group-hover:scale-105 transition-transform duration-500" 
-                        />
-                      </div>
-                      <div className="p-5">
-                        <h4 className="font-bold text-gray-900 mb-1">{product.name}</h4>
-                        <div className="flex items-center text-pink-500 text-sm font-semibold mt-3 group-hover:text-pink-600">
-                          View Details <ArrowRight className="w-4 h-4 ml-1 transition-transform group-hover:translate-x-1" />
-                        </div>
-                      </div>
-                    </Link>
-                  );
-                })}
-              </div>
-              <div className="text-center mt-8">
-                <Link href="/custom-signs" className="inline-block bg-gray-900 hover:bg-pink-500 text-white font-bold py-3 px-8 rounded-full transition-colors duration-300 shadow-sm">
-                  View All Products
-                </Link>
-              </div>
-            </div>
+            <BlogConversionWidgets slug={slug} relatedProducts={relatedProducts} />
 
           </div>
         </article>

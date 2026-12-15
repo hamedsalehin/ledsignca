@@ -2,7 +2,7 @@
 title: "Support"
 date: "2023-04-17"
 description: "Support from our archive."
-image: ""
+image: "/images/products/main-page/all_signs_product-toronto-printing-ca.png"
 type: "post"
 ---
 

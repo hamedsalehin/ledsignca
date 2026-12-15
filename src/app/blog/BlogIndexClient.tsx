@@ -69,7 +69,7 @@ export function BlogIndexClient({ posts }: { posts: BlogPostItem[] }) {
                         />
                       )}
                       <Image
-                        src={image && image.trim() !== "" ? image : "/uploads/2023/08/neon-led2-300x146.jpg"}
+                        src={image && image.trim() !== "" ? image : "/images/products/main-page/all_signs_product-toronto-printing-ca.png"}
                         alt={title}
                         fill
                         unoptimized
